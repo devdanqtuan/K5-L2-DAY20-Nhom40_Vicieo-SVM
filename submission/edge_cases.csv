@@ -1,1 +1,5 @@
 ec_id,clip,frame,description,choices,triage,rule_id,cr_id,status
+EC-01,clip_083,24,Biển báo bên phải đường bị tán cây/biển hiệu che một phần và nghiêng góc hẹp,gán traffic_sign với occluded=1 | bỏ qua vì không đọc rõ nhóm biển,,R-SIGN-01,,open
+EC-02,clip_289,24,Cụm đèn tín hiệu trên cần vươn bên trái quay ngang/lưng và đèn xanh bên trái cho làn cắt ngang,gán tất cả đèn | chỉ gán đèn chính diện hướng xe chạy | gán occluded/unknown,,R-LIGHT-01,,open
+EC-03,clip_354,0,Mặt sau biển báo tròn bị cắt một nửa ở rìa trái khung hình,gán traffic_sign group=other | không gán mặt sau biển,,R-SIGN-01,,open
+EC-04,clip_226,24,Xe máy đỗ kín dọc bó vỉa và tán cây che một phần biển cấm đỗ bên phải,chia nhiều đoạn track khi bị che | giữ 1 track bật occluded=1,,R-TRK-02,,open

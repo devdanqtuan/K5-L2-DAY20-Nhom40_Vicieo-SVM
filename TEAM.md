@@ -1,9 +1,9 @@
 # Nhóm Day 20
 
-- Level học: …
-- Hình thức: nhóm / cá nhân (giữ một)
-- Mã nhóm hoặc mã cá nhân Coach cấp: …
-- Làm cá nhân: nhóm đối chiếu trên overlap clip (mã + tài khoản GitHub): …
+- Level học: L2
+- Hình thức: nhóm 
+- Mã nhóm hoặc mã cá nhân Coach cấp: N40 Vicieo
+
 
 | Tài khoản GitHub | Vai vòng 1 → vòng 2 | Phần việc hoặc tệp phụ trách |
 |---|---|---|
