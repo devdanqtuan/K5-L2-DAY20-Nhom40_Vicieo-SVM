@@ -42,3 +42,8 @@ Missed là số track chỉ có trong bản đã sửa. Số này phản ánh c�
 | delete | 9 | — | traffic_light | — |
 | delete | 10 | — | traffic_sign | — |
 | delete | 11 | — | traffic_light | — |
+
+### Giải thích 3 ví dụ model bỏ sót (missed) tiêu biểu
+1. **Track `#8` (`crosswalk`, `clip_354 f0–f49`):** Dải vạch người đi bộ kích thước lớn ở phần dưới khung hình nhưng bị người đi bộ/xe cắt ngang và không có nhãn dạng polygon trong tập huấn luyện mặc định của `YOLOE-26s-seg`, nên model bỏ sót cả 50 frame.
+2. **Track `#0` (`traffic_light`, `clip_354 f0–f49`):** Đèn tín hiệu giao thông ở xa/góc trái có kích thước nhỏ và ngược sáng buổi sớm nên model bỏ sót toàn bộ 50 frame.
+3. **Track `#4` (`traffic_sign`, `clip_354 f0–f49`):** Biển báo giao thông phía trước/bên đường có kích thước nhỏ hoặc lẫn nền cây nên `YOLOE-26s-seg` không giữ được track ổn định (confidence dưới ngưỡng).

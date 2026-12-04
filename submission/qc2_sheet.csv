@@ -1,1 +1,64 @@
 label_id,clip,frame,track_id,label,qc_code,severity,rule_id,ambiguous_pending,note
+L001,clip_083,0,0,road_curb,,,,no,bó vỉa trái đầu clip
+L002,clip_083,34,0,road_curb,,,,no,bó vỉa trái cuối đoạn
+L003,clip_083,0,1,road_curb,,,,no,bó vỉa phải đầu clip
+L004,clip_083,29,1,road_curb,,,,no,bó vỉa phải cuối đoạn
+L005,clip_083,10,2,lane,,,,no,vạch tim đường giữa clip
+L006,clip_083,49,4,traffic_sign,,,,no,biển chỉ dẫn cuối clip
+L007,clip_083,10,7,crosswalk,,,,no,vạch đi bộ đầu đoạn
+L008,clip_083,20,7,crosswalk,QCV-23,nhẹ,R-CURB-01,no,polygon vạch đi bộ lệch 18.8 px f19->f20
+L009,clip_083,20,10,traffic_sign,QCV-21,chính,R-TRK-01,no,hộp biển báo nhảy 18 px (IoU<0.1) f19->f20
+L010,clip_004,0,0,road_curb,,,,no,bó vỉa trái đầu clip
+L011,clip_004,24,0,road_curb,,,,no,bó vỉa trái giữa clip
+L012,clip_004,49,0,road_curb,,,,no,bó vỉa trái cuối clip
+L013,clip_004,0,1,road_curb,,,,no,bó vỉa phải đầu clip
+L014,clip_004,25,1,road_curb,,,,no,bó vỉa phải giữa clip
+L015,clip_004,49,1,road_curb,,,,no,bó vỉa phải cuối clip
+L016,clip_004,10,2,lane,,,,no,vạch làn giữa đường
+L017,clip_004,40,2,lane,QCV-23,nhẹ,R-CURB-01,no,polyline vạch làn nhảy 37.6 px f39->f40
+L018,clip_004,25,3,traffic_sign,QCV-21,chính,R-TRK-01,no,biển báo #3 nhảy 34 px f24->f25
+L019,clip_023,0,0,lane,,,,no,vạch vàng đầu clip
+L020,clip_023,25,0,lane,,,,no,vạch vàng giữa clip
+L021,clip_023,49,0,lane,,,,no,vạch vàng cuối clip
+L022,clip_023,0,1,road_curb,,,,no,bó vỉa đầu clip
+L023,clip_023,22,1,road_curb,QCV-23,nhẹ,R-CURB-01,no,polyline bó vỉa nhảy >10 px f21->f22
+L024,clip_023,49,1,road_curb,,,,no,bó vỉa cuối clip
+L025,clip_023,30,2,traffic_sign,,,,no,biển cấm đầu đoạn
+L026,clip_023,40,2,traffic_sign,,,,no,biển cấm rõ
+L027,clip_023,45,3,traffic_light,,,,no,đèn đỏ cuối clip
+L028,clip_126,0,0,road_curb,,,,no,bó vỉa trái đầu clip
+L029,clip_126,7,0,road_curb,,,,no,bó vỉa trái trước khi xe máy che tại f8
+L030,clip_126,9,0,road_curb,,,,no,bó vỉa trái sau đoạn vắng f8
+L031,clip_126,25,0,road_curb,,,,no,bó vỉa trái giữa clip
+L032,clip_126,49,0,road_curb,,,,no,bó vỉa trái cuối clip
+L033,clip_126,20,1,road_curb,,,,no,bó vỉa phải đầu đoạn
+L034,clip_126,30,1,road_curb,,,,no,bó vỉa phải giữa clip
+L035,clip_126,41,1,road_curb,QCV-23,nhẹ,R-CURB-01,no,polyline bó vỉa nhảy 10.2 px f40->f41
+L036,clip_126,49,1,road_curb,,,,no,bó vỉa phải cuối clip
+L037,clip_226,0,0,lane,,,,no,vạch trắng trái đầu clip
+L038,clip_226,15,0,lane,,,,no,vạch trắng trái rõ
+L039,clip_226,5,1,lane,,,,no,vạch trắng phải đầu đoạn
+L040,clip_226,22,1,lane,QCV-23,nhẹ,R-CURB-01,no,polyline vạch phải nhảy 21.3 px f21->f22
+L041,clip_226,5,2,road_curb,,,,no,bó vỉa trái đầu clip
+L042,clip_226,20,2,road_curb,,,,no,bó vỉa trái rõ
+L043,clip_226,30,3,road_curb,,,,no,bó vỉa phải vào cua
+L044,clip_226,45,4,road_curb,,,,no,bó vỉa đoạn sau cua
+L045,clip_226,48,5,crosswalk,,,,no,vạch đi bộ cuối clip
+L046,clip_289,0,0,traffic_light,,,,no,đèn đỏ cột phải đầu clip
+L047,clip_289,24,0,traffic_light,,,,no,đèn đỏ cột phải giữa clip
+L048,clip_289,49,1,traffic_light,,,,no,đèn đếm giây cột phải cuối clip
+L049,clip_289,10,2,traffic_light,,,,no,đèn giữa ngã tư
+L050,clip_289,24,3,traffic_light,,,,no,đèn đếm giây giữa ngã tư
+L051,clip_289,24,10,traffic_sign,,,,no,biển báo góc trái
+L052,clip_289,35,14,traffic_sign,,,,no,biển cấm cột phải
+L053,clip_289,0,18,lane,,,,no,vạch vàng đầu clip
+L054,clip_289,49,18,lane,,,,no,vạch vàng cuối clip
+L055,clip_354,0,0,traffic_light,,,,no,đèn tín hiệu giữa ngã tư đầu clip
+L056,clip_354,25,2,traffic_light,,,,no,đèn đỏ giữa ngã tư
+L057,clip_354,0,4,traffic_sign,,,,yes,mặt sau biển tròn rìa trái (EC-03 chờ duyệt CR-01)
+L058,clip_354,25,6,traffic_sign,,,,no,biển cấm phía trước
+L059,clip_354,49,7,traffic_sign,,,,no,biển chỉ dẫn cuối clip
+L060,clip_354,10,8,crosswalk,,,,no,vạch đi bộ đầu clip
+L061,clip_354,25,8,crosswalk,,,,no,vạch đi bộ giữa clip
+L062,clip_354,49,8,crosswalk,,,,no,vạch đi bộ cuối clip
+L063,clip_354,25,9,road_curb,,,,no,bó vỉa đỏ-trắng góc trái
